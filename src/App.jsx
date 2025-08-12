@@ -2,7 +2,7 @@
 import Navbar from './assets/components/Navbar'
 
 import './App.css'
-import Aboutus from './assets/components/Aboutus'
+import Aboutus from './assets/components/AboutUs'
 // import About from ".//About Us";
 
 
